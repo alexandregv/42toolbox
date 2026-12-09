@@ -42,4 +42,11 @@ It creates nice aliases and functions:
 - valgrind_docker_{make,custom} : two functions to run valgrind (and your program) inside docker. No more false positive with valgrind on macOS
 
 ## Stargazers over time
-[![Stargazers over time](https://starchart.cc/alexandregv/42toolbox.svg?variant=adaptive)](https://starchart.cc/alexandregv/42toolbox)
+
+<a href="https://www.star-history.com/?repos=alexandregv%2F42toolbox&type=date&legend=bottom-right">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=alexandregv/42toolbox&type=date&theme=dark&legend=bottom-right" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=alexandregv/42toolbox&type=date&legend=bottom-right" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=alexandregv/42toolbox&type=date&legend=bottom-right" />
+ </picture>
+</a>
